@@ -1,5 +1,3 @@
-# prplSecureBoot™
-
 The prplSecureBoot™ implements a secure boot process to ensure "trusted execution", anchored to a
 root-of-trust, in embedded connected devices that power the Internet of Things. The current version
 is targed to Microchip Technology’s PIC32MZ microcontrollers.
