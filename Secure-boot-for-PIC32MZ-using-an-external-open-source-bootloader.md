@@ -140,4 +140,4 @@ Use the "make load" command to flash it to the board.
 The hypervisor will only start if successfully verified. Otherwise, the board will remain in halt state
 and a red LED (LED1) will be turned on, as showed in image bellow.
 
-![Boot verification failed](http://marceloneves.net/public/pic32mz_starter_kit.jpg)
+![Boot verification failed](http://marceloneves.net/public/pic32mz_starter_kit-small.jpg)
