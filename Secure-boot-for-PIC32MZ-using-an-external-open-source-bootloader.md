@@ -82,5 +82,5 @@ ls Microchip_Eth_Starter_Kit_UART_SecureBoot.hex
 ```
 
 The resulting bootloader image will be at **Microchip_Eth_Starter_Kit_UART_SecureBoot.hex**
-Use the MPLAB IPE tool to flash the 
+Use the MPLAB IPE tool to flash it to the board.
 
