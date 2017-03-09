@@ -1,5 +1,9 @@
 
-# Install the dependencies
+This page describes how to build a secure boot loader that verifies a signed firmware.
+
+# Bulding prplSecureBoot tools
+ 
+## Installing dependencies
 
 ```
 apt-get install git
@@ -8,9 +12,9 @@ apt-get install gcc
 apt-get install libssl-dev
 ```
 
-# Obtain the prplSecureBoot source code
+## Obtaining the prplSecureBoot source code
 
-```bash
+```
 git clone https://github.com/prplfoundation/prpl-secure-boot
 ```
 
@@ -21,15 +25,15 @@ cd prpl-secure-boot
 git checkout master
 ```
 
-# Build prplSecureBoot tools
+## Building and testing tools
 
-```bash
+```
 make && make test
 ```
 
-Add prpl-secure-boot/bin to user PATH.
+Make sure to add prpl-secure-boot/bin to user PATH.
 
-# Generate the pair of keys:
+# Generating the pair of keys:
 
 First, generate the keys. For example:
 
@@ -52,7 +56,9 @@ Then, export the public key to be used as root key within the bootloader.
 gen_rootkey public_key.pem > rootkey.h
 ```
 
-# Obtain the PIC32-avrdude-bootloader source code
+# Building the secure bootloader
+
+## Obtaining the PIC32-avrdude-bootloader source code
 
 ```
 git clone https://github.com/mvneves/PIC32-avrdude-bootloader
@@ -65,8 +71,7 @@ cd PIC32-avrdude-bootloader
 git checkout secure-boot
 ```
 
-# Build the secure bootloader
-
+# Building the secure bootloader image
 
 Copy rootkey.h file to the bootloader directory:
 
@@ -75,7 +80,7 @@ cp rootkey.h PIC32-avrdude-bootloader/bootloaders/secureboot/
 ```
 
 Build the bootloader (for now, we only support Microchip PIC32MZ Starter Kit):
-```bash
+```
 cd PIC32-avrdude-bootloader/bootloaders
 make  microchip-eth-sk-uart-secureboot
 ls Microchip_Eth_Starter_Kit_UART_SecureBoot.hex
@@ -84,10 +89,9 @@ ls Microchip_Eth_Starter_Kit_UART_SecureBoot.hex
 The resulting bootloader image will be at **Microchip_Eth_Starter_Kit_UART_SecureBoot.hex**
 Use the MPLAB IPE tool to flash it to the board.
 
+# Generating a signed firmware image for prplHypervisor
 
-# Generate a signed firmware image for prplHypervisor
-
-## Obtain the prplHypervisor source code
+## Obtaining the prplHypervisor source code
 
 ```
 git clone https://github.com/prplfoundation/prpl-hypervisor
@@ -100,8 +104,7 @@ cd prpl-hypervisor
 git checkout secure-boot
 ```
 
-
-## Build a bare-metal application with a signed image
+## Building a bare-metal application with a signed image
 
 Obs: edit the Makefile PRIV_KEY variable to point to private_key.pem generated before.
 
@@ -133,5 +136,4 @@ Firmware written to /tmp/prplHypervisor.bin.signed
 
 The resulting firmware image will be at **firmware.hex**.
 Use the "make load" command to flash it to the board.
-
 
