@@ -1,7 +1,7 @@
 
 This page describes how to build a secure boot loader that verifies a signed firmware.
 
-# Bulding prplSecureBoot tools
+# Building prplSecureBoot tools
  
 ## Installing dependencies
 
