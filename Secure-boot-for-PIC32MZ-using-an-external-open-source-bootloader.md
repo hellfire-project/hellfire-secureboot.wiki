@@ -1,7 +1,7 @@
 
 # Install the dependencies
 
-```bash
+```
 apt-get install git
 apt-get install make
 apt-get install gcc
@@ -16,7 +16,7 @@ git clone https://github.com/prplfoundation/prpl-secure-boot
 
 The prpl-secure-boot directory should be created. Then, checkout the master branch. 
 
-```bash
+```
 cd prpl-secure-boot
 git checkout master
 ```
@@ -33,7 +33,7 @@ Add prpl-secure-boot/bin to user PATH.
 
 First, generate the keys. For example:
 
-```bash
+```
 gen_keypair 
 Generating RSA private key ...
 .....................+++
@@ -48,19 +48,19 @@ RSA keypair sucessfully generated:
 
 Then, export the public key to be used as root key within the bootloader.
 
-```bash
+```
 gen_rootkey public_key.pem > rootkey.h
 ```
 
 # Obtain the PIC32-avrdude-bootloader source code
 
-```bash
+```
 git clone https://github.com/mvneves/PIC32-avrdude-bootloader
 ```
 
 The PIC32-avrdude-bootloader directory should be created. Then, checkout the secureboot branch. 
 
-```bash
+```
 cd PIC32-avrdude-bootloader
 git checkout secureboot
 ```
@@ -70,7 +70,7 @@ git checkout secureboot
 
 Copy rootkey.h file to the bootloader directory:
 
-```bash
+```
 cp rootkey.h PIC32-avrdude-bootloader/bootloaders/secureboot/
 ```
 
