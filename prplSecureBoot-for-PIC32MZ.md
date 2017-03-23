@@ -172,6 +172,7 @@ Starting hypervisor execution.
 Blink green LED! Total of 0 timer ticks.
 Blink green LED! Total of 900 timer ticks.
 Blink green LED! Total of 1800 timer ticks.
+...
 ```
 
 The hypervisor will only start if successfully verified. Otherwise, the board will remain in halt state
