@@ -58,8 +58,6 @@ gen_rootkey public_key.pem > rootkey.h
 
 # Building prplSecureBoot bootloader
 
-# Building the secure bootloader image
-
 Copy rootkey.h file to the bootloader directory:
 
 ```
