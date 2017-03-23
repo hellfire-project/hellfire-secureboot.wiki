@@ -10,3 +10,9 @@ This main code must perform the same kind of verification for other applications
 prplSecureBoot™ and prplHypervisor™ technologies are part of the prplSecurity™ open source 
 framework and are released under prpl Foundation permissive license – see http://prplfoundation.org/ip-policy.
 
+***
+Table of Contents
+
+1. Supported boards
+2. Building environment
+3. [[prplSecureBoot for PIC32MZ demo | https://github.com/prplfoundation/prpl-secure-boot/wiki/prplSecureBoot-for-PIC32MZ]]
