@@ -15,4 +15,4 @@ Table of Contents
 
 1. Supported boards
 2. Building environment
-3. [[prplSecureBoot for PIC32MZ demo | https://github.com/prplfoundation/prpl-secure-boot/wiki/prplSecureBoot-for-PIC32MZ]]
+3. [[prplSecureBoot for PIC32MZ demo | https://github.com/prplfoundation/prpl-secure-boot/wiki/Secure-boot-for-PIC32MZ-using-prplSecureBoot%E2%84%A2]]
