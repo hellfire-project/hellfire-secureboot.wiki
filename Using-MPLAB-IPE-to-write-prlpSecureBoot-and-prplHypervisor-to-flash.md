@@ -1,0 +1,33 @@
+
+
+## Connect to board
+
+Select the appropriate Device (e.g., PIC32MZ2048EFM144) and click on "Connect" button.
+
+![Step 1](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe1.jpg)
+
+## Write prplSecureBoot
+
+Load prplSecureBoot image (Microchip_Eth_Starter_Kit_SecureBoot.hex) and click on "Program" button.
+
+![Step 2](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe2.jpg)
+
+## Write prplHypervisor
+
+Go to Settings > Advanced Mode > Memory.
+
+![Step 3](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe3.jpg)
+
+Uncheck the "Allow Tool to select memories and ranges" option.
+In the Manual select area, check "Programa Memory" and "Configuration Memory.
+Change the "Program Memory Range" to 0x1D000000 - 0x1D01FFFF.
+
+![Step 4](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe4.jpg)
+
+Uncheck the "Erase All before Program" option.
+
+![Step 5](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe5.jpg)
+
+Load prplHypervisor image (firmware.hex) and click on "Program" button.
+
+![Step 6](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe6.jpg)
