@@ -72,7 +72,7 @@ ls Microchip_Eth_Starter_Kit_SecureBoot.hex
 ```
 
 The resulting bootloader image will be at **Microchip_Eth_Starter_Kit_SecureBoot.hex**
-Use the [[MPLAB IPE tool to flash image | https://github.com/prplfoundation/prpl-secure-boot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
+Use the [[MPLAB IPE tool to flash it | https://github.com/prplfoundation/prpl-secure-boot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
 
 
 # Generating a signed firmware image for prplHypervisor
@@ -121,7 +121,7 @@ Firmware written to /tmp/prplHypervisor.bin.signed
 ```
 
 The resulting firmware image will be at **firmware.hex**.
-Use the MPLAB IPE tool to flash it to the board.
+Use the [[MPLAB IPE tool to flash it | https://github.com/prplfoundation/prpl-secure-boot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
 
 The booloader will calculate the firmware hash and verify the signature:
 
