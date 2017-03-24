@@ -1,4 +1,4 @@
-
+This page describes how to write bootloader and firmware image to the board flash using MPLAB IPE.
 
 ## Connect to board
 
