@@ -6,6 +6,8 @@ Select the appropriate Device (e.g., PIC32MZ2048EFM144) and click on "Connect" b
 
 ![Step 1](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe01.jpg)
 
+### Configure tool to enter in Advanced Mode
+
 ## Write prplSecureBoot
 
 Load prplSecureBoot image (Microchip_Eth_Starter_Kit_SecureBoot.hex) and click on "Program" button.
