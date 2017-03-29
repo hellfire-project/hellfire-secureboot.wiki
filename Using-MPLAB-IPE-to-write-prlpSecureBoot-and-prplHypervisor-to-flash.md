@@ -4,7 +4,7 @@ This page describes how to write bootloader and firmware image to the board flas
 
 Select the appropriate Device (e.g., PIC32MZ2048EFM144) and click on "Connect" button.
 
-![Step 1](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe1.jpg)
+![Step 1](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe01.jpg)
 
 ## Write prplSecureBoot
 
