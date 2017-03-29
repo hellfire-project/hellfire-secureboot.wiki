@@ -44,4 +44,6 @@ Load prplHypervisor image (firmware.hex) and click on "Program" button.
 
 ![Step 9](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe09.jpg)
 
+Done!
+
 ![Step 10](https://github.com/prplfoundation/prpl-secure-boot/blob/master/docs/images/mplab_ipe10.jpg)
