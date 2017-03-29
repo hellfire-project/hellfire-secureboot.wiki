@@ -1,6 +1,6 @@
 <p align="justify"> Before compiling the prplSecureBoot&trade; for the first time, you need to setup a building environment on your host machine. An install script will automatize the most of the steps. Around 900MB will be downloaded. </p>
 
-# Prerequisites
+## Prerequisites
 
 * Ubuntu 64-bit 14.04 LTS or higher. It should work on Debian as well;
 * A PIC32MZ supported board;
@@ -8,7 +8,7 @@
 
 **Note**: The installation script supports only 64-bit systems.
 
-# List of Packages to be Installed
+## List of Packages to be Installed
 
 * gcc-multilib;
 * libc6:i386;
@@ -21,11 +21,11 @@
 * libconfig-dev;
 * git.
 
-# List of tools to be Installed
+## List of tools to be Installed
 
 * MPLABX IPE.
 
-# Running The Install Script
+## Running The Install Script
 
 Install the git client.
 
