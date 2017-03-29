@@ -13,6 +13,6 @@ framework and are released under prpl Foundation permissive license – see http
 ***
 Table of Contents
 
-1. Supported boards
+1. [[Supported boards | https://github.com/prplfoundation/prpl-secure-boot/wiki/Supported-Boards]]
 2. Building environment
 3. [[prplSecureBoot for PIC32MZ demo | https://github.com/prplfoundation/prpl-secure-boot/wiki/Secure-boot-for-PIC32MZ-using-prplSecureBoot%E2%84%A2]]
