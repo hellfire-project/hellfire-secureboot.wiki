@@ -2,15 +2,6 @@
 This page describes how to build a secure boot loader that verifies a signed firmware.
 
 # Building prplSecureBoot tools
- 
-## Installing dependencies
-
-```
-apt-get install git
-apt-get install make
-apt-get install gcc
-apt-get install libssl-dev
-```
 
 ## Obtaining the prplSecureBoot source code
 
