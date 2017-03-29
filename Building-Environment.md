@@ -42,8 +42,8 @@ git clone https://github.com/prplfoundation/prpl-secure-boot
 <p align="justify">The git clone command will create a prpl-secure-boot folder. Now, you can perform the install-tools.sh script. This script will download and install the packages and tools needed to compile prpl-secure-boot. You can find the install-tools.sh script in the <i>prpl-secure-boot/bin</i> folder.</p>
 
 ```
-chmod +x prpl-secure-boot/bin/install-tools.sh
-sudo prpl-secure-boot/bin/install-tools.sh
+chmod +x prpl-secure-boot/scripts/install-tools.sh
+sudo prpl-secure-boot/scripts/install-tools.sh
 ```
 
 Follow the instruction on the screen. You will need to restart your computer after the installation.
