@@ -74,6 +74,15 @@ ls Microchip_Eth_Starter_Kit_SecureBoot.hex
 The resulting bootloader image will be at **Microchip_Eth_Starter_Kit_SecureBoot.hex**
 Use the [[MPLAB IPE tool to flash it | https://github.com/prplfoundation/prpl-secure-boot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
 
+Starting the board at this time will produce the following output:
+```
+===========================================================
+prplSecureBoot v0.1.0 [Mar 29 2017, 00:15:34]
+Copyright (c) 2017, prpl Foundation
+===========================================================
+No firmware image found.
+Invalid firmware.
+``` 
 
 # Generating a signed firmware image for prplHypervisor
 
