@@ -15,7 +15,7 @@ apt-get install libssl-dev
 ## Obtaining the prplSecureBoot source code
 
 ```
-git clone https://github.com/prplfoundation/prpl-secure-boot
+git clone https://github.com/hellfire-project/hellfire-secureboot
 ```
 
 The prpl-secure-boot directory should be created. Then, checkout the master branch. 

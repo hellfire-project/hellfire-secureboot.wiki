@@ -6,7 +6,7 @@ This page describes how to build a secure boot loader that verifies a signed fir
 ## Obtaining the prplSecureBoot source code
 
 ```
-git clone https://github.com/prplfoundation/prpl-secure-boot
+git clone https://github.com/hellfire-project/hellfire-secureboot
 ```
 
 The prpl-secure-boot directory should be created. Then, checkout the master branch. 
@@ -63,7 +63,7 @@ ls Microchip_Eth_Starter_Kit_SecureBoot.hex
 ```
 
 The resulting bootloader image will be at **Microchip_Eth_Starter_Kit_SecureBoot.hex**
-Use the [[MPLAB IPE tool to flash it | https://github.com/prplfoundation/prpl-secure-boot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
+Use the [[MPLAB IPE tool to flash it | https://github.com/hellfire-project/hellfire-secureboot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
 
 Starting the board at this time will produce the following output:
 ```
@@ -121,7 +121,7 @@ Firmware written to /tmp/prplHypervisor.bin.signed
 ```
 
 The resulting firmware image will be at **firmware.hex**.
-Use the [[MPLAB IPE tool to flash it | https://github.com/prplfoundation/prpl-secure-boot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
+Use the [[MPLAB IPE tool to flash it | https://github.com/hellfire-project/hellfire-secureboot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
 
 The booloader will calculate the firmware hash and verify the signature:
 
