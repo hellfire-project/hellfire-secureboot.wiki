@@ -9,10 +9,10 @@ This page describes how to build a secure boot loader that verifies a signed fir
 git clone https://github.com/hellfire-project/hellfire-secureboot
 ```
 
-The prpl-secure-boot directory should be created. Then, checkout the master branch. 
+The hellfire-secureboot directory should be created. Then, checkout the master branch. 
 
 ```
-cd prpl-secure-boot
+cd hellfire-secureboot
 git checkout master
 ```
 
@@ -22,7 +22,7 @@ git checkout master
 make && make test
 ```
 
-Make sure to add prpl-secure-boot/bin to user PATH.
+Make sure to add hellfire-secureboot/bin to user PATH.
 
 # Generating the pair of keys:
 
@@ -52,12 +52,12 @@ gen_rootkey public_key.pem > rootkey.h
 Copy rootkey.h file to the bootloader directory:
 
 ```
-cp rootkey.h prpl-secure-boot/bootloaders/
+cp rootkey.h hellfire-secureboot/bootloaders/
 ```
 
 Build the bootloader (for now, we only support Microchip PIC32MZ Starter Kit):
 ```
-cd prpl-secure-boot/bootloaders/platform/pic32mz_starter_kit
+cd hellfire-secureboot/bootloaders/platform/pic32mz_starter_kit
 make
 ls Microchip_Eth_Starter_Kit_SecureBoot.hex
 ```
@@ -98,7 +98,7 @@ Obs: edit the Makefile PRIV_KEY variable to point to private_key.pem generated b
 cd platform/pic32mz_starter_kit
 make
 ...
-../../scripts/genhex.sh -k /home/veiga/prpl-secure-boot/tests/sample/private_key.pem blink 
+../../scripts/genhex.sh -k /home/veiga/hellfire-secureboot/tests/sample/private_key.pem blink 
 0x9d008000
 32768
 0+1 records in

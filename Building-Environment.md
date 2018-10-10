@@ -39,11 +39,11 @@ Clone the prplSecureBoot&trade; repository.
 git clone https://github.com/hellfire-project/hellfire-secureboot
 ```
 
-<p align="justify">The git clone command will create a prpl-secure-boot folder. Now, you can perform the install-tools.sh script. This script will download and install the packages and tools needed to compile prpl-secure-boot. You can find the install-tools.sh script in the <i>prpl-secure-boot/bin</i> folder.</p>
+<p align="justify">The git clone command will create a hellfire-secureboot folder. Now, you can perform the install-tools.sh script. This script will download and install the packages and tools needed to compile hellfire-secureboot. You can find the install-tools.sh script in the <i>hellfire-secureboot/bin</i> folder.</p>
 
 ```
-chmod +x prpl-secure-boot/scripts/install-tools.sh
-sudo prpl-secure-boot/scripts/install-tools.sh
+chmod +x hellfire-secureboot/scripts/install-tools.sh
+sudo hellfire-secureboot/scripts/install-tools.sh
 ```
 
 Follow the instruction on the screen. You will need to restart your computer after the installation.
