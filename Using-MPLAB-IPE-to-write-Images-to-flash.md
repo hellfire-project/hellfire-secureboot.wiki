@@ -14,17 +14,17 @@ Log on using default password "microchip". Check option "Keep me looged in".
 
 ![Step 3](https://github.com/hellfire-project/hellfire-secureboot/blob/master/docs/images/mplab_ipe03.jpg)
  
-## Write prplSecureBoot
+## Write the secure bootloader
 
 Check the "Erase All before Program" option.
 
 ![Step 4](https://github.com/hellfire-project/hellfire-secureboot/blob/master/docs/images/mplab_ipe04.jpg)
 
-Load prplSecureBoot image (Microchip_Eth_Starter_Kit_prplSecureBoot.hex) and click on "Program" button.
+Load bootloader image (Microchip_Eth_Starter_Kit_prplSecureBoot.hex) and click on "Program" button.
 
 ![Step 5](https://github.com/hellfire-project/hellfire-secureboot/blob/master/docs/images/mplab_ipe05.jpg)
 
-## Write prplHypervisor
+## Write the hypervisor
 
 Go to Settings > Advanced Mode > Memory.
 
@@ -40,7 +40,7 @@ Uncheck the "Erase All before Program" option.
 
 ![Step 8](https://github.com/hellfire-project/hellfire-secureboot/blob/master/docs/images/mplab_ipe08.jpg)
 
-Load prplHypervisor image (firmware.hex) and click on "Program" button.
+Load the hypervisor image (firmware.hex) and click on "Program" button.
 
 ![Step 9](https://github.com/hellfire-project/hellfire-secureboot/blob/master/docs/images/mplab_ipe09.jpg)
 

@@ -1,9 +1,9 @@
 
-This page describes how to build a secure boot loader that verifies a signed firmware.
+This page describes how to build a secure bootloader that verifies a signed firmware.
 
-# Building prplSecureBoot tools
+# Building the Hellfire Secureboot tools
 
-## Obtaining the prplSecureBoot source code
+## Obtaining the Hellfire Secureboot source code
 
 ```
 git clone https://github.com/hellfire-project/hellfire-secureboot
@@ -47,7 +47,7 @@ Then, export the public key to be used as root key within the bootloader.
 gen_rootkey public_key.pem > rootkey.h
 ```
 
-# Building prplSecureBoot bootloader
+# Building bootloader
 
 Copy rootkey.h file to the bootloader directory:
 
@@ -63,7 +63,7 @@ ls Microchip_Eth_Starter_Kit_SecureBoot.hex
 ```
 
 The resulting bootloader image will be at **Microchip_Eth_Starter_Kit_SecureBoot.hex**
-Use the [[MPLAB IPE tool to flash it | https://github.com/hellfire-project/hellfire-secureboot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
+Use the [[MPLAB IPE tool to flash it | https://github.com/hellfire-project/hellfire-secureboot/wiki/Using-MPLAB-IPE-to-write-Images-to-flash]] to the board.
 
 Starting the board at this time will produce the following output:
 ```
@@ -75,18 +75,18 @@ No firmware image found.
 Invalid firmware.
 ``` 
 
-# Generating a signed firmware image for prplHypervisor
+# Generating a signed firmware image for the Hellfire Hypervisor
 
-## Obtaining the prplHypervisor source code
-
-```
-git clone https://github.com/prplfoundation/prpl-hypervisor
-```
-
-The prpl-hypervisor directory should be created. Then, checkout the secure-boot branch. 
+## Obtaining the Hellfire Hypervisor source code
 
 ```
-cd prpl-hypervisor
+git clone https://github.com/hellfire-project/hellfire-hypervisor
+```
+
+The hellfire-hypervisor directory should be created. Then, checkout the secure-boot branch. 
+
+```
+cd hellfire-hypervisor
 git checkout secure-boot
 ```
 
@@ -121,7 +121,7 @@ Firmware written to /tmp/prplHypervisor.bin.signed
 ```
 
 The resulting firmware image will be at **firmware.hex**.
-Use the [[MPLAB IPE tool to flash it | https://github.com/hellfire-project/hellfire-secureboot/wiki/Using-MPLAB-IPE-to-write-prlpSecureBoot-and-prplHypervisor-to-flash]] to the board.
+Use the [[MPLAB IPE tool to flash it | https://github.com/hellfire-project/hellfire-secureboot/wiki/Using-MPLAB-IPE-to-write-Images-to-flash]] to the board.
 
 The booloader will calculate the firmware hash and verify the signature:
 

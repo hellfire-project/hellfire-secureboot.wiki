@@ -1,4 +1,4 @@
-<p align="justify"> Before compiling the prplSecureBoot&trade; for the first time, you need to setup a building environment on your host machine. An install script will automatize the most of the steps. Around 900MB will be downloaded. </p>
+<p align="justify"> Before compiling the Hellfire Secureboot for the first time, you need to setup a building environment on your host machine. An install script will automatize the most of the steps. Around 900MB will be downloaded. </p>
 
 ## Prerequisites
 
@@ -33,7 +33,7 @@ Install the git client.
 sudo apt-get install git
 ```
 
-Clone the prplSecureBoot&trade; repository.
+Clone the Hellfire Secureboot repository.
 
 ```bash
 git clone https://github.com/hellfire-project/hellfire-secureboot
@@ -48,4 +48,4 @@ sudo hellfire-secureboot/scripts/install-tools.sh
 
 Follow the instruction on the screen. You will need to restart your computer after the installation.
 
-If you have any problem with the *install-tools.sh* script, please, install the tools and packages manually following the steps [[here | https://github.com/prplfoundation/prpl-hypervisor/wiki/Configuring-The-Building-Environment-Manually]].
+If you have any problem with the *install-tools.sh* script, please, install the tools and packages manually following the steps [[here | https://github.com/hellfire-project/hellfire-hypervisor/wiki/Configuring-The-Building-Environment-Manually]].

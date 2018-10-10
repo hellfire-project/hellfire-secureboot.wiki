@@ -1,7 +1,7 @@
 
 This page describes how to build a secure boot loader that verifies a signed firmware.
 
-# Building prplSecureBoot tools
+# Building the Hellfire Secureboot tools
  
 ## Installing dependencies
 
@@ -12,7 +12,7 @@ apt-get install gcc
 apt-get install libssl-dev
 ```
 
-## Obtaining the prplSecureBoot source code
+## Obtaining the Hellfire Secureboot source code
 
 ```
 git clone https://github.com/hellfire-project/hellfire-secureboot
@@ -89,18 +89,18 @@ ls Microchip_Eth_Starter_Kit_UART_SecureBoot.hex
 The resulting bootloader image will be at **Microchip_Eth_Starter_Kit_UART_SecureBoot.hex**
 Use the MPLAB IPE tool to flash it to the board.
 
-# Generating a signed firmware image for prplHypervisor
+# Generating a signed firmware image for the Hellfire Hypervisor
 
-## Obtaining the prplHypervisor source code
-
-```
-git clone https://github.com/prplfoundation/prpl-hypervisor
-```
-
-The prpl-hypervisor directory should be created. Then, checkout the secure-boot branch. 
+## Obtaining the Hellfire Hypervisor source code
 
 ```
-cd prpl-hypervisor
+git clone https://github.com/hellfire-project/hellfire-hypervisor
+```
+
+The hellfire-hypervisor directory should be created. Then, checkout the secure-boot branch. 
+
+```
+cd hellfire-hypervisor
 git checkout secure-boot
 ```
 
