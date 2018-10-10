@@ -9,7 +9,7 @@ not been modified) of the "main code" (e.g., next-stage bootloader or Hellfire H
 This main code must perform the same kind of verification for other applications creating a chain-of-trust.
 
 The Hellfire SecureBoot, Hellfire Hypervisor and its related technologies are part of the Hellfire Project
-and are available as open source under the ISC License(<a href=https://opensource.org/licenses/ISC>https://opensource.org/licenses/ISC</a>).
+and are available as open source under the ISC License (<a href=https://opensource.org/licenses/ISC>https://opensource.org/licenses/ISC</a>).
 
 
 ***
